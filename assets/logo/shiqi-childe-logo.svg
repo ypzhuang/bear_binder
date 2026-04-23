@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>十七公子 SHQI CHILDE logo</title>
+  <desc>Monochrome logo combining a bichon half-body silhouette with a cupcake-inspired hairline.</desc>
+  <style>
+    .ink {
+      fill: none;
+      stroke: #2D221D;
+      stroke-width: 16;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .solid {
+      fill: #2D221D;
+    }
+
+    .cn {
+      fill: #2D221D;
+      font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 88px;
+      font-weight: 700;
+      letter-spacing: 6px;
+    }
+
+    .en {
+      fill: #2D221D;
+      font-family: "Avenir Next", "Noto Sans", "Helvetica Neue", Arial, sans-serif;
+      font-size: 30px;
+      font-weight: 600;
+      letter-spacing: 11px;
+    }
+  </style>
+
+  <g transform="translate(0 10)">
+    <g aria-label="bichon cupcake mark">
+      <path
+        class="ink"
+        d="M474 484
+           C426 468 389 424 385 371
+           C380 313 415 262 465 245
+           C480 205 518 182 560 191
+           C568 161 589 138 619 133
+           C653 127 681 146 692 174
+           C731 159 777 168 806 197
+           C836 204 860 226 875 254
+           C901 301 900 362 873 408
+           C851 446 815 472 772 485
+           C756 490 741 490 726 484"
+      />
+      <path
+        class="ink"
+        d="M579 193
+           C575 166 585 143 604 134
+           C631 121 662 133 674 157
+           C684 179 679 203 663 217"
+      />
+      <path
+        class="ink"
+        d="M474 484
+           C516 459 552 463 578 484
+           C598 462 633 462 657 484
+           C680 465 712 459 726 484
+           L701 638
+           Q600 681 499 638
+           Z"
+      />
+      <path class="ink" d="M535 521L523 621" />
+      <path class="ink" d="M600 505V641" />
+      <path class="ink" d="M665 521L677 621" />
+
+      <path
+        class="ink"
+        d="M521 479
+           C509 467 507 447 516 435
+           C526 422 545 420 557 430
+           C568 439 571 456 564 470
+           C557 483 541 488 528 484"
+      />
+      <path class="ink" d="M520 444Q526 436 532 444" />
+      <path class="ink" d="M536 438Q542 430 548 438" />
+      <path class="ink" d="M552 444Q558 436 563 445" />
+
+      <path
+        class="ink"
+        d="M679 479
+           C691 467 693 447 684 435
+           C674 422 655 420 643 430
+           C632 439 629 456 636 470
+           C643 483 659 488 672 484"
+      />
+      <path class="ink" d="M680 444Q674 436 668 444" />
+      <path class="ink" d="M664 438Q658 430 652 438" />
+      <path class="ink" d="M648 444Q642 436 637 445" />
+
+      <circle class="solid" cx="549" cy="347" r="8" />
+      <circle class="solid" cx="651" cy="347" r="8" />
+      <path
+        class="solid"
+        d="M600 372
+           C614 372 625 381 625 393
+           C625 406 613 416 600 416
+           C587 416 575 406 575 393
+           C575 381 586 372 600 372
+           Z"
+      />
+      <path class="ink" d="M600 402V423" />
+      <path class="ink" d="M578 432Q589 445 600 445Q611 445 622 432" />
+      <path class="ink" d="M548 388Q600 365 652 388" />
+    </g>
+
+    <text class="cn" x="600" y="775" text-anchor="middle">十七公子</text>
+    <text class="en" x="600" y="830" text-anchor="middle">SHQI CHILDE</text>
+  </g>
+</svg>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title>十七公子 icon mark</title>
+  <desc>Monochrome bichon and cupcake icon for the dessert cake shop SHQI CHILDE.</desc>
+  <style>
+    .ink {
+      fill: none;
+      stroke: #2D221D;
+      stroke-width: 18;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .solid {
+      fill: #2D221D;
+    }
+  </style>
+
+  <g transform="translate(0 18)">
+    <path
+      class="ink"
+      d="M274 444
+         C226 430 189 387 185 334
+         C180 278 215 227 265 210
+         C280 170 318 147 360 156
+         C368 126 389 103 419 98
+         C453 92 481 111 492 139
+         C531 124 577 133 606 162
+         C636 169 660 191 675 219
+         C701 266 700 327 673 373
+         C651 411 615 437 572 450"
+    />
+    <path
+      class="ink"
+      d="M379 158
+         C375 131 385 108 404 99
+         C431 86 462 98 474 122
+         C484 144 479 168 463 182"
+    />
+    <path
+      class="ink"
+      d="M274 444
+         C316 419 352 423 378 444
+         C398 422 433 422 457 444
+         C480 425 512 419 526 444
+         L501 598
+         Q400 641 299 598
+         Z"
+    />
+    <path class="ink" d="M335 481L323 581" />
+    <path class="ink" d="M400 465V601" />
+    <path class="ink" d="M465 481L477 581" />
+
+    <path
+      class="ink"
+      d="M321 439
+         C309 427 307 407 316 395
+         C326 382 345 380 357 390
+         C368 399 371 416 364 430
+         C357 443 341 448 328 444"
+    />
+    <path class="ink" d="M320 404Q326 396 332 404" />
+    <path class="ink" d="M336 398Q342 390 348 398" />
+    <path class="ink" d="M352 404Q358 396 363 405" />
+
+    <path
+      class="ink"
+      d="M479 439
+         C491 427 493 407 484 395
+         C474 382 455 380 443 390
+         C432 399 429 416 436 430
+         C443 443 459 448 472 444"
+    />
+    <path class="ink" d="M480 404Q474 396 468 404" />
+    <path class="ink" d="M464 398Q458 390 452 398" />
+    <path class="ink" d="M448 404Q442 396 437 405" />
+
+    <circle class="solid" cx="349" cy="312" r="9" />
+    <circle class="solid" cx="451" cy="312" r="9" />
+    <path
+      class="solid"
+      d="M400 337
+         C414 337 425 346 425 358
+         C425 371 413 381 400 381
+         C387 381 375 371 375 358
+         C375 346 386 337 400 337
+         Z"
+    />
+    <path class="ink" d="M400 367V388" />
+    <path class="ink" d="M378 397Q389 410 400 410Q411 410 422 397" />
+    <path class="ink" d="M348 353Q400 330 452 353" />
+  </g>
+</svg>
