@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 620" width="500" height="620">
+
+  <g id="bichon-cake-logo">
+
+    <!-- ============================================ -->
+    <!-- BICHON + CAKE COMBINED GRAPHIC               -->
+    <!-- Single color: #3C2415 (warm dark brown)      -->
+    <!-- ============================================ -->
+
+    <g fill="#3C2415" stroke="none">
+
+      <!-- CAKE TOP - merges naturally into fluffy bichon head hair -->
+
+      <!-- Candle -->
+      <rect x="245" y="42" width="10" height="32" rx="3"/>
+      <!-- Candle flame -->
+      <path d="M250,42 Q244,30 250,18 Q256,30 250,42 Z"/>
+
+      <!-- Cake top tier -->
+      <rect x="210" y="72" width="80" height="28" rx="6"/>
+      <!-- Cake top frosting -->
+      <ellipse cx="250" cy="72" rx="44" ry="8"/>
+
+      <!-- Frosting drips - organic transition to fur -->
+      <path d="M214,90 Q214,108 220,108 Q226,108 226,95" fill="#3C2415"/>
+      <path d="M234,90 Q232,115 240,115 Q248,115 246,92" fill="#3C2415"/>
+      <path d="M254,90 Q252,112 258,112 Q264,112 262,92" fill="#3C2415"/>
+      <path d="M272,90 Q274,108 280,108 Q286,108 286,95" fill="#3C2415"/>
+
+      <!-- Cake bottom tier / transition band -->
+      <rect x="200" y="88" width="100" height="18" rx="4"/>
+
+      <!-- ====== FLUFFY HEAD OUTLINE ====== -->
+      <!-- Cloud-like bumps forming the bichon's round fluffy head -->
+
+      <!-- Top fluff - connects to cake naturally -->
+      <circle cx="215" cy="115" r="22"/>
+      <circle cx="250" cy="108" r="24"/>
+      <circle cx="285" cy="115" r="22"/>
+
+      <!-- Side fluff - left -->
+      <circle cx="195" cy="135" r="24"/>
+      <circle cx="180" cy="162" r="25"/>
+      <circle cx="178" cy="195" r="24"/>
+      <circle cx="185" cy="225" r="22"/>
+
+      <!-- Side fluff - right -->
+      <circle cx="305" cy="135" r="24"/>
+      <circle cx="320" cy="162" r="25"/>
+      <circle cx="322" cy="195" r="24"/>
+      <circle cx="315" cy="225" r="22"/>
+
+      <!-- Bottom cheek fluff -->
+      <circle cx="198" cy="248" r="20"/>
+      <circle cx="220" cy="260" r="18"/>
+      <circle cx="280" cy="260" r="18"/>
+      <circle cx="302" cy="248" r="20"/>
+
+      <!-- Fill center of head -->
+      <ellipse cx="250" cy="185" rx="75" ry="80"/>
+
+      <!-- ====== FACE (White negative space) ====== -->
+      <ellipse cx="250" cy="195" rx="55" ry="58" fill="white"/>
+
+      <!-- ====== FACIAL FEATURES ====== -->
+
+      <!-- Eyes -->
+      <ellipse cx="228" cy="185" rx="10" ry="11"/>
+      <ellipse cx="272" cy="185" rx="10" ry="11"/>
+      <!-- Eye sparkles -->
+      <circle cx="232" cy="181" r="3.5" fill="white"/>
+      <circle cx="276" cy="181" r="3.5" fill="white"/>
+
+      <!-- Eyebrows - subtle arcs -->
+      <path d="M215,170 Q228,164 240,170" stroke="#3C2415" stroke-width="2" fill="none" stroke-linecap="round"/>
+      <path d="M260,170 Q272,164 285,170" stroke="#3C2415" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+      <!-- Nose -->
+      <path d="M244,215 Q250,224 256,215 Q250,212 244,215 Z"/>
+
+      <!-- Mouth -->
+      <path d="M240,222 Q250,232 260,222" stroke="#3C2415" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+      <!-- Little tongue -->
+      <ellipse cx="250" cy="229" rx="5" ry="4" fill="#C9887A"/>
+
+      <!-- Blush cheeks -->
+      <circle cx="212" cy="210" r="7" fill="#E8CFC5" opacity="0.8"/>
+      <circle cx="288" cy="210" r="7" fill="#E8CFC5" opacity="0.8"/>
+
+      <!-- ====== EARS ====== -->
+      <!-- Left ear -->
+      <ellipse cx="186" cy="168" rx="22" ry="32" transform="rotate(18,186,168)"/>
+      <ellipse cx="190" cy="170" rx="12" ry="20" transform="rotate(18,190,170)" fill="white"/>
+
+      <!-- Right ear -->
+      <ellipse cx="314" cy="168" rx="22" ry="32" transform="rotate(-18,314,168)"/>
+      <ellipse cx="310" cy="170" rx="12" ry="20" transform="rotate(-18,310,170)" fill="white"/>
+
+      <!-- ====== HALF BODY ====== -->
+
+      <!-- Body -->
+      <path d="M195,255 Q195,300 205,330 L295,330 Q305,300 305,255 Z"/>
+
+      <!-- Body fluff sides -->
+      <circle cx="195" cy="270" r="16"/>
+      <circle cx="305" cy="270" r="16"/>
+      <circle cx="190" cy="295" r="14"/>
+      <circle cx="310" cy="295" r="14"/>
+
+      <!-- Chest white patch -->
+      <ellipse cx="250" cy="290" rx="38" ry="30" fill="white"/>
+
+      <!-- Bow tie -->
+      <path d="M232,278 L250,288 L250,278 L232,268 Z"/>
+      <path d="M268,278 L250,288 L250,278 L268,268 Z"/>
+      <circle cx="250" cy="278" r="5" fill="white"/>
+
+      <!-- ====== PAWS ====== -->
+
+      <!-- Left paw -->
+      <ellipse cx="218" cy="334" rx="24" ry="14"/>
+      <!-- Paw toe lines -->
+      <line x1="208" y1="330" x2="208" y2="340" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <line x1="218" y1="328" x2="218" y2="340" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <line x1="228" y1="330" x2="228" y2="340" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+      <!-- Right paw -->
+      <ellipse cx="282" cy="334" rx="24" ry="14"/>
+      <!-- Paw toe lines -->
+      <line x1="272" y1="330" x2="272" y2="340" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <line x1="282" y1="328" x2="282" y2="340" stroke="white" stroke-width="2" stroke-linecap="round"/>
+      <line x1="292" y1="330" x2="292" y2="340" stroke="white" stroke-width="2" stroke-linecap="round"/>
+
+    </g>
+
+    <!-- ============================================ -->
+    <!-- TEXT ELEMENTS                                 -->
+    <!-- ============================================ -->
+
+    <!-- Decorative line left -->
+    <line x1="100" y1="408" x2="170" y2="408" stroke="#3C2415" stroke-width="1" opacity="0.6"/>
+    <!-- Diamond -->
+    <polygon points="178,408 183,403 188,408 183,413" fill="#3C2415" opacity="0.6"/>
+
+    <!-- Decorative line right -->
+    <line x1="330" y1="408" x2="400" y2="408" stroke="#3C2415" stroke-width="1" opacity="0.6"/>
+    <!-- Diamond -->
+    <polygon points="322,408 317,403 312,408 317,413" fill="#3C2415" opacity="0.6"/>
+
+    <!-- Brand name: ???? -->
+    <text x="250" y="420" text-anchor="middle"
+          font-family="'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', 'Hiragino Sans GB', sans-serif"
+          font-weight="500" font-size="52" fill="#3C2415"
+          letter-spacing="10">????</text>
+
+    <!-- English name: SHQI CHILDE -->
+    <text x="250" y="460" text-anchor="middle"
+          font-family="'Futura', 'Helvetica Neue', 'Arial', sans-serif"
+          font-weight="300" font-size="18" fill="#3C2415"
+          letter-spacing="10">SHQI CHILDE</text>
+
+    <!-- Tagline dots and text -->
+    <text x="250" y="500" text-anchor="middle"
+          font-family="'PingFang SC', 'Noto Sans SC', 'Microsoft YaHei', sans-serif"
+          font-weight="300" font-size="13" fill="#3C2415"
+          letter-spacing="5">— ?????? —</text>
+
+  </g>
+
+</svg>
