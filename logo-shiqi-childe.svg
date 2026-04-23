@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 860" role="img" aria-labelledby="title desc">
+  <title id="title">Dessert shop logo for SHQI CHILDE</title>
+  <desc id="desc">Monochrome logo: bichon half body with paws, head hair naturally merged into a cake top.</desc>
+
+  <defs>
+    <style>
+      .mono {
+        fill: none;
+        stroke: #1f1f1f;
+        stroke-width: 14;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .mono-fill {
+        fill: #1f1f1f;
+      }
+      .brand-cn {
+        font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+        font-weight: 700;
+        font-size: 78px;
+        letter-spacing: 4px;
+        fill: #1f1f1f;
+      }
+      .brand-en {
+        font-family: "Avenir Next", "Montserrat", "Segoe UI", sans-serif;
+        font-weight: 600;
+        font-size: 34px;
+        letter-spacing: 8px;
+        fill: #1f1f1f;
+      }
+    </style>
+  </defs>
+
+  <!-- Cake flame -->
+  <path class="mono" d="M410 126 C432 98 432 68 410 50 C388 68 388 98 410 126 Z" />
+
+  <!-- Cream / cake top merged into bichon fluffy hair -->
+  <path class="mono" d="
+    M264 272
+    C248 238 266 200 300 198
+    C306 164 342 146 374 160
+    C398 132 442 132 466 160
+    C498 146 534 164 540 198
+    C574 200 592 238 576 272
+    C600 304 588 346 554 358
+    C548 392 514 410 484 398
+    C444 430 376 430 336 398
+    C306 410 272 392 266 358
+    C232 346 220 304 244 272
+    Z" />
+
+  <!-- Cake cream texture lines -->
+  <path class="mono" d="M336 206 C352 228 350 258 334 278" />
+  <path class="mono" d="M410 184 C430 212 430 250 410 286" />
+  <path class="mono" d="M484 206 C500 228 498 258 482 278" />
+
+  <!-- Bichon ears -->
+  <path class="mono" d="M296 328 C252 358 242 430 282 474 C306 498 338 490 348 456" />
+  <path class="mono" d="M524 328 C568 358 578 430 538 474 C514 498 482 490 472 456" />
+
+  <!-- Face outline -->
+  <path class="mono" d="
+    M350 422
+    C358 392 386 374 410 374
+    C434 374 462 392 470 422
+    C476 446 470 474 454 490
+    C444 500 428 506 410 506
+    C392 506 376 500 366 490
+    C350 474 344 446 350 422
+    Z" />
+
+  <!-- Eyes -->
+  <circle class="mono-fill" cx="384" cy="434" r="9" />
+  <circle class="mono-fill" cx="436" cy="434" r="9" />
+
+  <!-- Nose and smile -->
+  <path class="mono-fill" d="M410 454 C394 454 398 474 410 474 C422 474 426 454 410 454 Z" />
+  <path class="mono" d="M388 484 C398 498 422 498 432 484" />
+
+  <!-- Half body chest -->
+  <path class="mono" d="M326 528 C338 568 364 596 410 600 C456 596 482 568 494 528" />
+  <path class="mono" d="M326 528 C300 534 282 556 282 582 C282 612 306 634 334 636" />
+  <path class="mono" d="M494 528 C520 534 538 556 538 582 C538 612 514 634 486 636" />
+
+  <!-- Two little paws -->
+  <path class="mono" d="
+    M348 634
+    C338 612 344 586 364 578
+    C384 570 406 584 410 606
+    C414 584 436 570 456 578
+    C476 586 482 612 472 634
+    Z" />
+  <path class="mono" d="M376 620 C382 608 394 602 410 602 C426 602 438 608 444 620" />
+
+  <!-- Brand text -->
+  <text class="brand-cn" x="410" y="742" text-anchor="middle">&#21313;&#19971;&#20844;&#23376;</text>
+  <text class="brand-en" x="410" y="794" text-anchor="middle">SHQI CHILDE</text>
+</svg>
